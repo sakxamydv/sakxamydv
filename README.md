@@ -1,128 +1,165 @@
-<div align="center">
+# Saksham Yadav
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=26&pause=1200&color=E5E5E5&center=true&vCenter=true&width=600&lines=SAKSHAM+YADAV;Hello+,+friend!" alt="Typing SVG" />
+\<div align="center">
 
-----------------------------------------------------------------------------------------
-<div align="center">
+\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=25&pause=1500&color=C9A86A&center=true&vCenter=true&width=650&lines=SAKSHAM+YADAV;Computer+Science+Student;Building+%C2%B7+Breaking+%C2%B7+Understanding](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=500\&size=25\&pause=1500\&color=C9A86A\&center=true\&vCenter=true\&width=650\&lines=SAKSHAM+YADAV;Computer+Science+Student;Building+%C2%B7+Breaking+%C2%B7+Understanding)" />
 
-<img src="GoldenOrder.png" height="200"/>
+\<br/>
 
-</div>
+\<img src="GoldenOrder.png" width="100%" alt="Elden Ring — Golden Order"/>
 
+\<br/>\<br/>
 
-<br/>
-<br/>
-<img src="https://img.shields.io/badge/-BACKEND-000000?style=flat-square&color=1a1a1a&labelColor=1a1a1a" height="26"/>
-<img src="https://img.shields.io/badge/-MACHINE%20LEARNING-000000?style=flat-square&color=2b2b2b&labelColor=2b2b2b" height="26"/>
-<img src="https://img.shields.io/badge/-SECURITY-000000?style=flat-square&color=3d3d3d&labelColor=3d3d3d" height="26"/>
-<img src="https://img.shields.io/badge/-LINUX-000000?style=flat-square&color=4f4f4f&labelColor=4f4f4f" height="26"/>
+**Computer Science Student · Developer · Lifelong Learner**
 
-</div>
+[Website](https://sakshamyadav.info.np) · [GitHub](https://github.com/sakxamydv) · [LinkedIn](https://linkedin.com/in/saksham-yadav-684042378)
 
-<br/>
+\<br/>
 
-## 01 — WHO
+\<img src="[https://img.shields.io/badge/BACKEND-181818?style=flat-square&logo=fastapi&logoColor=C9A86A](https://img.shields.io/badge/BACKEND-181818?style=flat-square\&logo=fastapi\&logoColor=C9A86A)"/>
+\<img src="[https://img.shields.io/badge/SYSTEMS-181818?style=flat-square&logo=linux&logoColor=C9A86A](https://img.shields.io/badge/SYSTEMS-181818?style=flat-square\&logo=linux\&logoColor=C9A86A)"/>
+\<img src="[https://img.shields.io/badge/AI%20%2F%20ML-181818?style=flat-square&logo=pytorch&logoColor=C9A86A](https://img.shields.io/badge/AI%20%2F%20ML-181818?style=flat-square\&logo=pytorch\&logoColor=C9A86A)"/>
+\<img src="[https://img.shields.io/badge/SECURITY-181818?style=flat-square&logo=wireshark&logoColor=C9A86A](https://img.shields.io/badge/SECURITY-181818?style=flat-square\&logo=wireshark\&logoColor=C9A86A)"/>
 
-<table>
-  <tr>
-    <td width="45%" align="center" valign="top">
-      <br/>
-      <img src="ascii-diagram (6).svg" width="100%"/>
-    </td>
-    <td width="60%" valign="top">
-      <h3>Saksham Yadav</h3>
-      <p><i>Learning computer science from first principles.</i></p>
+\</div>
 
- <p>
-        Coding for 6+ years—starting with web basics before grounding my foundation in 
-        <b>C</b>, <b>Python</b>, and daily-driving <b>Linux</b> (Ubuntu & Arch/Hyprland) for 2+ years.
-      </p>
+---
 
-  <b>Core Technical Domains</b>
-      <ul>
-        <li><b>Security & Networking:</b> Wireshark, Nmap, Burp Suite, Metasploit, Scapy, OSINT Framework, MitM, XSS, SQLi, AuthN/AuthZ, TCP/IP, OSI Model.</li>
-        <li><b>Current Focus:</b> Backend Engineering & Applied AI (ML / DL / NLP / CV)</li>
-      </ul>
-    </td>
-  </tr>
-</table>
+## 01 / About
 
+\<table>
+\<tr>
+\<td width="38%" align="center" valign="middle">
 
+\<img src="ascii-diagram%20(6).svg" width="100%" alt="Saksham — profile portrait"/>
 
-  
-</div>
+\</td> \<td width="62%" valign="middle">
 
-## 03 — WHAT I'M DOING NOW
+### Hello, I'm Saksham.
 
+I'm a Computer Science student currently pursuing **BSc CSIT** under Tribhuvan University, Nepal.
+
+I enjoy understanding how things work beneath the surface — from low-level programming and operating systems to backend architecture, networks and machine learning.
+
+My approach to programming is simple: understand the fundamentals, build things from scratch, and learn by experimenting.
+
+**Areas of interest**
+
+- Backend & Systems Engineering
+- Machine Learning & Deep Learning
+- Computer Networks & Cybersecurity
+- Algorithms & Data Structures
+- Linux and Open Source Software
+
+\</td> \</tr> \</table>
+
+## 02 / Current Focus
+
+```text
+01. BUILDING
+    Developing backend applications and exploring API architecture.
+
+02. LEARNING
+    Deepening my understanding of machine learning,
+    neural networks and mathematical foundations.
+
+03. EXPLORING
+    Network protocols, cryptography and application security.
+
+04. PRACTISING
+    Data structures, algorithms and problem solving.
+
+05. EXPERIMENTING
+    Linux, Arch, Hyprland and low-level programming.
 ```
-> designing an MNIST classifier from raw NumPy — no Keras, no shortcuts
-> studying backend architecture patterns for high-throughput systems
-> mapping network layers with Wireshark, Nmap, Burp Suite, Scapy, Ettercap
-> living inside Arch + Hyprland, two years and counting
-```
 
-<br/>
+## 03 / Selected Work
 
-## 04 — STACK
+A few projects and learning repositories from my development journey.
 
-<div align="center">
+| Project                                                                                | Description                                                             | Technologies         |
+| :------------------------------------------------------------------------------------- | :---------------------------------------------------------------------- | :------------------- |
+| [Voice Chat](https://github.com/Ez-Saksham/Voice_chat)                                 | Multi-client communication application built around socket programming. | Python, Sockets      |
+| [MNIST Neural Network](https://github.com/sakxamydv/MNIST-Neural-Network-From-Scratch) | Exploring neural networks through implementation from scratch.          | Python, NumPy        |
+| [REST API — Golang](https://github.com/sakxamydv/REST-API-GOLANG)                      | Exploring REST API development using Go.                                | Go                   |
+| [Personal Website](https://github.com/sakxamydv/site)                                  | My personal website and web development experiments.                    | HTML, CSS            |
+| [Cryptopals Questions](https://github.com/sakxamydv/Cryptopals_questions)              | Practical cryptography exercises and problem solving.                   | Python, Cryptography |
+| [Deep Learning Notes](https://github.com/sakxamydv/DEEPLEARNING-NOTES)                 | Learning notes and experiments in deep learning.                        | Python, ML           |
 
+*More experiments, coursework and projects are available in my repositories.*
 
+## 04 / Technical Stack
 
-<br/>
+\<div align="center">
 
-| Realm | Spectral Conduit |
-|:---|:---|
-| **Primary Runes** | `C` · `C++` · `Python` |
-| **Daemon Architectures** | `FastAPI` · `PostgreSQL` · `Jinja` |
-| **Machine Cognition** | `NumPy` · `TensorFlow` · `Scikit-Learn` |
-| **Cyber-Offensive** | `Wireshark` · `Nmap` · `Burp Suite` · `Scapy` · `Ettercap` |
-| **Sub-Kernel Constructs** | `Arch (Hyprland)` · `Ubuntu` |
+### Languages
 
-<br/>
+\<img src="[https://skillicons.dev/icons?i=c,cpp,python,go,html,css&theme=dark](https://skillicons.dev/icons?i=c,cpp,python,go,html,css\&theme=dark)"/>
 
-<!-- Languages -->
-![C](https://img.shields.io/badge/C-0D1117?style=for-the-badge&logo=c&logoColor=00F5D4)
-![C++](https://img.shields.io/badge/C++-0D1117?style=for-the-badge&logo=c%2B%2B&logoColor=00F5D4)
-![Python](https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=00F5D4)
+### Backend & Databases
 
-<!-- Backend & AI -->
-![FastAPI](https://img.shields.io/badge/FastAPI-0D1117?style=for-the-badge&logo=fastapi&logoColor=00F5D4)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0D1117?style=for-the-badge&logo=postgresql&logoColor=00F5D4)
-![NumPy](https://img.shields.io/badge/NumPy-0D1117?style=for-the-badge&logo=numpy&logoColor=00F5D4)
-![Kaggle](https://img.shields.io/badge/Kaggle-0D1117?style=for-the-badge&logo=kaggle&logoColor=00F5D4)
+\<img src="[https://skillicons.dev/icons?i=fastapi,postgres,sqlite,git&theme=dark](https://skillicons.dev/icons?i=fastapi,postgres,sqlite,git\&theme=dark)"/>
 
-<!-- Offensive & OS -->
-![Arch Linux](https://img.shields.io/badge/Arch--Linux-0D1117?style=for-the-badge&logo=arch-linux&logoColor=00F5D4)
-![Ubuntu](https://img.shields.io/badge/Ubuntu-0D1117?style=for-the-badge&logo=ubuntu&logoColor=00F5D4)
-![Wireshark](https://img.shields.io/badge/Wireshark-0D1117?style=for-the-badge&logo=wireshark&logoColor=00F5D4)
-![Git](https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git&logoColor=00F5D4)
+### Machine Learning
 
-<br/>
+\<img src="[https://skillicons.dev/icons?i=numpy,pytorch,tensorflow,sklearn&theme=dark](https://skillicons.dev/icons?i=numpy,pytorch,tensorflow,sklearn\&theme=dark)"/>
 
+### Systems & Tools
 
-</div>
+\<img src="[https://skillicons.dev/icons?i=linux,arch,bash,git,github,vscode&theme=dark](https://skillicons.dev/icons?i=linux,arch,bash,git,github,vscode\&theme=dark)"/>
 
+\</div>
 
-## 06 — REACH ME
-----------------------------------------------------------------------------------------
+## 05 / GitHub Activity
 
-<div align="center">
+\<div align="center">
 
-### Have any thing to make or break ?
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=sakxamydv&show_icons=true&hide_border=true&bg_color=0D1117&title_color=C9A86A&icon_color=C9A86A&text_color=C9D1D9&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=sakxamydv\&show_icons=true\&hide_border=true\&bg_color=0D1117\&title_color=C9A86A\&icon_color=C9A86A\&text_color=C9D1D9\&include_all_commits=true)"/>
 
-<br/>
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=sakxamydv&layout=compact&hide_border=true&bg_color=0D1117&title_color=C9A86A&text_color=C9D1D9](https://github-readme-stats.vercel.app/api/top-langs/?username=sakxamydv\&layout=compact\&hide_border=true\&bg_color=0D1117\&title_color=C9A86A\&text_color=C9D1D9)"/>
 
-<a href="https://linkedin.com/in/saksham-yadav-684042378"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="https://twitter.com/sakxamydv"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" /></a>
-<a href="https://www.kaggle.com/sakxamydv"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" /></a>
-<a href="mailto:sakxamydv@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+\<br/>
 
-<br/><br/>
-**Personal Site:** [`sakshamyadav.info.np`](https://www.sakshamyadav.info.np/)
+\<img width="95%" src="[https://github-readme-activity-graph.vercel.app/graph?username=sakxamydv&bg_color=0D1117&color=C9A86A&line=C9A86A&point=FFFFFF&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=sakxamydv\&bg_color=0D1117\&color=C9A86A\&line=C9A86A\&point=FFFFFF\&area=true\&hide_border=true)"/>
 
-<br/>
+\<br/>
 
-<sub><i>curiosity, a little madness, and a lot of first principles.</i></sub>
+\<img src="[https://komarev.com/ghpvc/?username=sakxamydv&style=flat-square&color=C9A86A&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=sakxamydv\&style=flat-square\&color=C9A86A\&label=PROFILE+VIEWS)"/>
 
-</div>
+\</div>
+
+## 06 / Beyond the Terminal
+
+Outside programming, I enjoy exploring:
+
+- Computer architecture and the philosophy of computing.
+- Linux customization and open-source ecosystems.
+- History, mythology and philosophy.
+- Game worlds and environmental storytelling — particularly Elden Ring and Dark Souls.
+
+## 07 / Get in Touch
+
+\<div align="center">
+
+### Have an interesting idea? Let's build something.
+
+I'm open to interesting collaborations, technical discussions and opportunities to learn from other developers.
+
+\<br/>
+
+\<a href="[https://linkedin.com/in/saksham-yadav-684042378](https://linkedin.com/in/saksham-yadav-684042378)">\<img src="[https://img.shields.io/badge/LinkedIn-181818?style=for-the-badge&logo=linkedin&logoColor=C9A86A](https://img.shields.io/badge/LinkedIn-181818?style=for-the-badge\&logo=linkedin\&logoColor=C9A86A)"/>\</a>
+\<a href="[https://twitter.com/sakxamydv](https://twitter.com/sakxamydv)">\<img src="[https://img.shields.io/badge/X-181818?style=for-the-badge&logo=x&logoColor=C9A86A](https://img.shields.io/badge/X-181818?style=for-the-badge\&logo=x\&logoColor=C9A86A)"/>\</a>
+\<a href="[https://www.kaggle.com/sakxamydv](https://www.kaggle.com/sakxamydv)">\<img src="[https://img.shields.io/badge/Kaggle-181818?style=for-the-badge&logo=kaggle&logoColor=C9A86A](https://img.shields.io/badge/Kaggle-181818?style=for-the-badge\&logo=kaggle\&logoColor=C9A86A)"/>\</a>
+\<a href="mailto\:sakxamydv\@gmail.com">\<img src="[https://img.shields.io/badge/Email-181818?style=for-the-badge&logo=gmail&logoColor=C9A86A](https://img.shields.io/badge/Email-181818?style=for-the-badge\&logo=gmail\&logoColor=C9A86A)"/>\</a>
+
+\<br/>\<br/>
+
+**Website:** [https://sakshamyadav.info.np](https://sakshamyadav.info.np)
+
+\<br/>
+
+*Per aspera ad astra.*
+
+\<sub>Through hardships to the stars.\</sub>
+
+\</div>
