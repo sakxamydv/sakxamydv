@@ -66,9 +66,9 @@
 | Realm | Tools |
 |:--|:--|
 | **Primary Runes** (languages) | `C` `C++` `Python` `Go` |
-| **Forge** (backend) | `FastAPI` `PostgreSQL` `SQLAlchemy` `Jinja` `JWT` `Postman` |
+| **Forge** (backend) | `FastAPI` `PostgreSQL` `SQLAlchemy` `Jinja` `JWT` `Postman` `Docker` |
 | **Sorceries** (ML) | `NumPy` `PyTorch` `TensorFlow` `Scikit-Learn` `Jupyter` `Kaggle` |
-| **Incantations** (security) | `Wireshark` `Nmap` `Burp Suite` `Metasploit` `Scapy` `Ettercap` |
+| **Incantations** (security) | `Wireshark` `Nmap` `Burp Suite` `Metasploit` `Scapy` `bettercap` |
 | **Sacred Grounds** (systems) | `Arch (Hyprland)` `Ubuntu` `Git` |
 
 ## 05 — Chronicle
