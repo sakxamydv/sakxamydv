@@ -31,12 +31,8 @@
       <h3>Saksham Yadav</h3>
       <p><i>Learning computer science from first principles.</i></p>
       <p>
-        BSc CSIT student at <b>Himalaya Darshan College</b>, Tribhuvan University (2026 – present).
-        I have been coding for 6+ years, starting with the web before building my foundation in
-        <b>C</b> and <b>Python</b>. I have daily-driven <b>Linux</b> (Ubuntu and Arch/Hyprland) for over two years.
-      </p>
-      <p><b>Current focus:</b> Backend engineering and applied AI (ML, DL, NLP, CV)</p>
-      <p><b>Security interests:</b> Network analysis, web security (XSS, SQLi, AuthN/AuthZ), MitM, OSINT, TCP/IP</p>
+        BSc CSIT student at <b> Tribhuvan University (2026 – present) - HDC </b>,.
+         Focused on backend engineering, applied AI and network security. <p>
     </td>
   </tr>
 </table>
@@ -48,20 +44,10 @@
 | [**Neural Network from Scratch**](https://github.com/sakxamydv/MNIST-Neural-Network-From-Scratch) | MNIST digit classification without ML frameworks *(in development)* | `Python` `NumPy` |
 | [**Multi-Threaded Voice Chat**](https://github.com/sakxamydv/Voice_chat) | Text over TCP and live audio over UDP | `Sockets` `Threading` |
 | [**Custom OAuth 2.0 Server**](https://github.com/sakxamydv/0Auth2-JWT-Custom-made) | How “Log in with…” works, built with JWT | `FastAPI` `OAuth 2.0` |
-| [**Micrograd**](https://github.com/sakxamydv/MICROGRAD-Karpathy) | Working through Andrej Karpathy’s micrograd | `Autograd` |
 | [**Titanic Problem**](https://github.com/sakxamydv/Titanic-Problem) | The classic Kaggle survival prediction challenge | `Jupyter` |
 
-## 03 — Now
 
-```text
-> building an MNIST classifier in raw NumPy: no Keras, no shortcuts
-> learning Go and PyTorch
-> studying backend architecture for high-throughput systems
-> mapping network layers with Wireshark, Nmap, Burp Suite, Scapy, Ettercap
-> living inside Arch + Hyprland
-```
-
-## 04 — Arsenal
+## 04 — STACK
 
 | Realm | Tools |
 |:--|:--|
@@ -71,7 +57,7 @@
 | **Incantations** (security) | `Wireshark` `Nmap` `Burp Suite` `Metasploit` `Scapy` `bettercap` |
 | **Sacred Grounds** (systems) | `Arch (Hyprland)` `Ubuntu` `Git` |
 
-## 05 — Chronicle
+## 05 — Activity
 
 <div align="center">
 
@@ -83,8 +69,7 @@
 
 <div align="center">
 
-### Have anything to make or break?
-
+### REACH
 [![Email](https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=C8AA6E)](mailto:sakxamydv@gmail.com)
 [![X](https://img.shields.io/badge/X-0D1117?style=for-the-badge&logo=x&logoColor=C8AA6E)](https://twitter.com/sakxamydv)
 [![Instagram](https://img.shields.io/badge/Instagram-0D1117?style=for-the-badge&logo=instagram&logoColor=C8AA6E)](https://instagram.com/sakxamydv)
